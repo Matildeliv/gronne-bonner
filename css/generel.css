@@ -1,0 +1,22 @@
+/* Import af 2 fonte fra Adobe Fonts */
+@import url("https://use.typekit.net/yam3jmd.css");
+
+/* Import af Merriweather Sans fra Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300;400;500;600;700;800&display=swap");
+
+/* FÆLLES VARIABLER */
+:root {
+    /* Farvevariabler */
+    --color-brown: #3D231B;
+    --color-beige: #EBD7AE;
+    --color-cream: #F3F1E6;
+    --color-gray: #BFB6AD;
+    --color-green: #172317;
+    --color-yellow: #F9E68B;
+    --color-hover: #899477;
+
+    /* Fontvariabler */
+    --font-heading: "pinecone-mvb-rough2", sans-serif;
+    --font-subheading: "metallophile-sp8", sans-serif;
+    --font-body: "Merriweather Sans", sans-serif;
+}
