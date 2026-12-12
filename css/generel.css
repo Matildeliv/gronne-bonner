@@ -46,25 +46,28 @@ body {
 h1 {
   font-family: var(--font-heading);
   font-weight: 400;
-  font-size: 3rem;
+  font-size: 2.5rem;
   color: var(--color-beige);
   line-height: 1.2;
+  margin-bottom: 24px;
 }
 
 /* Sekundære overskrifter */
 h2 {
   font-family: var(--font-subheading);
   font-weight: 300;
-  font-size: 2.5rem;
+  font-size: 2rem;
   line-height: 1.2;
+  margin-bottom: 16px;
 }
 
 /* Brødtekst */
 p {
   font-family: var(--font-body);
   font-weight: 400;
-  font-size: 1.5rem;
+  font-size: 1rem;
   line-height: 1.5;
+  margin-bottom: 16px;
 }
 
 /* Links: Arver tekstfarven fra det omkringliggende element */
@@ -116,7 +119,7 @@ header.container {
   color: var(--color-cream);
   text-decoration: none;
   font-family: var(--font-body);
-  font-size: 1rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
 }
