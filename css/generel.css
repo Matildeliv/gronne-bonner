@@ -126,6 +126,21 @@ header.container {
   color: var(--color-hover);
 }
 
+/* Støt os-knap i navigationen */
+.menu .menu-cta {
+  display: inline-block;
+  background-color: var(--color-yellow);
+  color: var(--color-brown);
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+/* Hover-effekt på Støt os-knappen */
+.menu .menu-cta:hover {
+  background-color: var(--color-hover);
+  color: var(--color-green);
+}
+
 /* Det mangler vi:
 - Fælles knapper og hover-effekter
 - Mobilmenu
