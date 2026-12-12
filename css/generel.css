@@ -21,6 +21,14 @@
   --font-body: "Merriweather Sans", sans-serif;
 }
 
+/* Skillelinje mellem sektionerne. I vælger selv, om I vil bruge den.
+Indsæt blot <hr> i jeres HTML dér, hvor I ønsker en skillelinje.*/
+hr {
+  border: none;
+  border-top: 1px solid var(--color-beige);
+  margin: 48px 0;
+}
+
 /* CSS-reset: Fjerner browserens standardafstande og sikrer ensartet beregning af elementernes størrelse */
 * {
   margin: 0;
@@ -76,7 +84,7 @@ a {
 }
 
 /* Fælles container: Begrænser indholdets bredde og sikrer ensartet afstand til skærmens kanter */
-/* Vigtigt guys – husk at bruge class="container" i jeres HTML,
+/* VIGTIGT – husk at bruge class="container" i jeres HTML,
 så vi får samme indholdsbredde og afstand til kanten på alle sider. */
 .container {
   max-width: 1500px;
