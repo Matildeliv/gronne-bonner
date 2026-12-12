@@ -1,0 +1,75 @@
+/* VARIABLER */
+:root {
+  --colour1: #3d2219;
+  --colour2: #ebd7ae;
+  --colour3: #f5f1e6;
+  --colour4: #bfb6ad;
+  --colour5: #16211e;
+  --colour6: #f9e68b;
+  --colourhover: #899477;
+}
+
+/* GRUNDLÆGGENDE */
+body {
+  margin: 0;
+  background-color: var(--colour5);
+  color: var(--colour3);
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+}
+
+header .logo {
+  display: block;
+}
+
+header .logo img {
+  display: block;
+  height: 3.5rem;
+  width: auto;
+}
+
+/* NAVIGATION */
+nav .menu {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav .menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+nav .menu a:hover,
+nav .menu a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+/* "Støt os"-knappen */
+nav .menu .menu-cta {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--colour6);
+  color: var(--colour1);
+  border-radius: 0.4rem;
+}
+
+nav .menu .menu-cta:hover,
+nav .menu .menu-cta:focus-visible {
+  background-color: var(--colourhover);
+  color: var(--colour6);
+}
