@@ -9,7 +9,7 @@
   /* Farvevariabler */
   --color-brown: #3d231b;
   --color-beige: #ebd7ae;
-  --color-cream: #f3f1e6;
+  --color-cream: #f5f1e6;
   --color-gray: #bfb6ad;
   --color-green: #172317;
   --color-yellow: #f9e68b;
@@ -47,6 +47,8 @@ h1 {
   font-family: var(--font-heading);
   font-weight: 400;
   font-size: 3rem;
+  color: var(--color-beige);
+  line-height: 1.2;
 }
 
 /* Sekundære overskrifter */
@@ -54,6 +56,7 @@ h2 {
   font-family: var(--font-subheading);
   font-weight: 300;
   font-size: 2.5rem;
+  line-height: 1.2;
 }
 
 /* Brødtekst */
@@ -61,4 +64,26 @@ p {
   font-family: var(--font-body);
   font-weight: 400;
   font-size: 1.5rem;
+  line-height: 1.5;
+}
+
+/* Links: Arver tekstfarven fra det omkringliggende element */
+a {
+  color: inherit;
+}
+
+/* Fælles container: Begrænser indholdets bredde og sikrer ensartet afstand til skærmens kanter */
+/* Vigtigt guys – husk at bruge class="container" i jeres HTML,
+så vi får samme indholdsbredde og afstand til kanten på alle sider. */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 64px;
+}
+
+/* Mindre afstand til kanten på mobil */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
 }
