@@ -1,22 +1,64 @@
-/* Import af 2 fonte fra Adobe Fonts */
+/* Import af fonte fra Adobe Fonts */
 @import url("https://use.typekit.net/yam3jmd.css");
 
 /* Import af Merriweather Sans fra Google Fonts */
 @import url("https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300;400;500;600;700;800&display=swap");
 
-/* FÆLLES VARIABLER */
+/* Fælles variabler, som kan genbruges på alle sider */
 :root {
-    /* Farvevariabler */
-    --color-brown: #3D231B;
-    --color-beige: #EBD7AE;
-    --color-cream: #F3F1E6;
-    --color-gray: #BFB6AD;
-    --color-green: #172317;
-    --color-yellow: #F9E68B;
-    --color-hover: #899477;
+  /* Farvevariabler */
+  --color-brown: #3d231b;
+  --color-beige: #ebd7ae;
+  --color-cream: #f3f1e6;
+  --color-gray: #bfb6ad;
+  --color-green: #172317;
+  --color-yellow: #f9e68b;
+  --color-hover: #899477;
 
-    /* Fontvariabler */
-    --font-heading: "pinecone-mvb-rough2", sans-serif;
-    --font-subheading: "metallophile-sp8", sans-serif;
-    --font-body: "Merriweather Sans", sans-serif;
+  /* Fontvariabler */
+  --font-heading: "pinecone-mvb-rough2", sans-serif;
+  --font-subheading: "metallophile-sp8", sans-serif;
+  --font-body: "Merriweather Sans", sans-serif;
+}
+
+/* CSS-reset: Fjerner browserens standardafstande og sikrer ensartet beregning af elementernes størrelse */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Fælles billedindstillinger: Sikrer, at billeder tilpasser sig deres container og bevarer deres proportioner */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Grundindstillinger for alle sider: Baggrundsfarve, tekstfarve og skrifttype */
+body {
+  background-color: var(--color-green);
+  color: var(--color-cream);
+  font-family: var(--font-body);
+}
+
+/* Primære overskrifter */
+h1 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 3rem;
+}
+
+/* Sekundære overskrifter */
+h2 {
+  font-family: var(--font-subheading);
+  font-weight: 300;
+  font-size: 2.5rem;
+}
+
+/* Brødtekst */
+p {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 1.5rem;
 }
