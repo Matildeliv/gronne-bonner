@@ -1,0 +1,592 @@
+/* ==========================================================
+   STØT OS – sidespecifik CSS
+   Bruger variabler og grundstyling fra generel.css
+   ========================================================== */
+
+/* Skjuler elementer visuelt, men beholder dem til skærmlæsere */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Understreg det aktive menupunkt (Støt os) */
+.menu a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+/* Afstand mellem sektionerne i main */
+main {
+  padding-top: 48px;
+  padding-bottom: 96px;
+}
+
+main > section {
+  margin-bottom: 120px;
+}
+
+/* ==========================================================
+   SEKTION 1: DONATION
+   ========================================================== */
+.donation-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+/* Tekst til venstre */
+.donation-text {
+  padding-top: 16px;
+  max-width: 480px;
+}
+
+.donation-text h2 {
+  font-size: 1.75rem;
+  margin-bottom: 40px;
+}
+
+.donation-text h1 {
+  text-transform: uppercase;
+  margin-bottom: 64px;
+}
+
+.donation-text p {
+  max-width: 420px;
+  margin-bottom: 12px;
+}
+
+/* "Har du spørgsmål?" med pil */
+.faq-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-weight: 300;
+}
+
+.faq-link::after {
+  content: "";
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 7px solid currentColor;
+}
+
+.faq-link:hover {
+  color: var(--color-hover);
+}
+
+/* Formularkort til højre */
+.donation-form {
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  border-radius: 40px;
+  padding: 36px 38px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.donation-form h2 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 1.75rem;
+  text-transform: uppercase;
+  margin-bottom: 0;
+}
+
+.donation-form h3 {
+  font-family: var(--font-subheading);
+  font-weight: 300;
+  font-size: 1.125rem;
+  margin-bottom: 4px;
+}
+
+.donation-form fieldset {
+  border: none;
+}
+
+.donation-form legend {
+  font-family: var(--font-subheading);
+  font-weight: 300;
+  font-size: 1.125rem;
+  margin-bottom: 8px;
+}
+
+/* --- Beløb: radio-inputs vises som knapper --- */
+.amount {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.amount legend {
+  width: 100%;
+}
+
+.amount input[type="radio"] {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.amount label {
+  border: 2px solid var(--color-brown);
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.amount label:hover {
+  background-color: var(--color-beige);
+}
+
+.amount input[type="radio"]:checked + label {
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+}
+
+.amount input[type="radio"]:focus-visible + label {
+  outline: 3px solid var(--color-hover);
+  outline-offset: 2px;
+}
+
+/* --- Betaling og frekvens --- */
+.payment,
+.frequency {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.frequency {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.frequency legend {
+  width: 100%;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.875rem;
+}
+
+.payment label,
+.frequency label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.donation-form input[type="radio"],
+.donation-form input[type="checkbox"] {
+  accent-color: var(--color-brown);
+}
+
+/* --- Personlige oplysninger --- */
+.personal-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.donation-form input[type="text"],
+.donation-form input[type="email"],
+.donation-form input[type="tel"],
+.donation-form textarea {
+  width: 100%;
+  background-color: transparent;
+  color: var(--color-brown);
+  border: 1px solid var(--color-brown);
+  border-radius: 4px;
+  padding: 12px 14px;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+}
+
+.donation-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.donation-form ::placeholder {
+  color: var(--color-gray);
+  opacity: 1;
+}
+
+.donation-form input:focus-visible,
+.donation-form textarea:focus-visible {
+  outline: 3px solid var(--color-hover);
+  outline-offset: 1px;
+}
+
+/* --- Betingelser og privatliv --- */
+.terms {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.privacy {
+  font-size: 0.625rem;
+  line-height: 1.4;
+  margin-bottom: 0;
+}
+
+/* --- Knap --- */
+.donation-form button {
+  background-color: var(--color-brown);
+  color: var(--color-beige);
+  border: none;
+  border-radius: 4px;
+  padding: 18px;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.donation-form button:hover {
+  background-color: var(--color-hover);
+  color: var(--color-brown);
+}
+
+.donation-form button:focus-visible {
+  outline: 3px solid var(--color-hover);
+  outline-offset: 2px;
+}
+
+.secure {
+  text-align: center;
+  font-size: 0.625rem;
+  margin-bottom: 0;
+}
+
+/* ==========================================================
+   SEKTION 2: FAQ
+   ========================================================== */
+.faq-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.faq-content {
+  max-width: 560px;
+}
+
+.faq-content h2 {
+  font-size: 1.75rem;
+  margin-bottom: 32px;
+}
+
+/* Ét spørgsmål */
+.faq-content details {
+  border-top: 1px solid var(--color-beige);
+}
+
+.faq-content details:last-of-type {
+  border-bottom: 1px solid var(--color-beige);
+  margin-bottom: 32px;
+}
+
+.faq-content summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 0;
+  list-style: none;
+  cursor: pointer;
+  font-weight: 300;
+}
+
+/* Fjerner browserens standardtrekant */
+.faq-content summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Plus/minus-ikon */
+.faq-content summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.faq-content details[open] summary::after {
+  content: "−";
+}
+
+.faq-content summary:hover {
+  color: var(--color-hover);
+}
+
+.faq-content summary:focus-visible {
+  outline: 3px solid var(--color-hover);
+  outline-offset: 2px;
+}
+
+.faq-content details p {
+  padding-bottom: 12px;
+  font-size: 0.9375rem;
+}
+
+.faq-content > p {
+  font-size: 0.875rem;
+  margin-bottom: 20px;
+}
+
+/* Kontakt-knap */
+.btn-kontakt {
+  display: inline-block;
+  background-color: var(--color-yellow);
+  color: var(--color-brown);
+  padding: 14px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+.btn-kontakt:hover {
+  background-color: var(--color-hover);
+  color: var(--color-yellow);
+}
+
+/* Billede */
+.faq-figure {
+  width: 100%;
+  max-width: 420px;
+  justify-self: center;
+}
+
+.faq-img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.faq-figure figcaption {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: var(--color-gray);
+}
+
+/* ==========================================================
+   SEKTION 3: GENNEMSIGTIGHED (én centreret kolonne)
+   ========================================================== */
+.transparency-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.transparency-section h2 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  font-size: 2.25rem;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  margin-bottom: 8px;
+}
+
+.transparency-section > p {
+  max-width: 660px;
+  margin-bottom: 48px;
+}
+
+.document-links {
+  list-style: none;
+  width: 100%;
+  max-width: 660px;
+}
+
+.document-links li {
+  border-top: 1px solid var(--color-beige);
+}
+
+.document-links li:last-child {
+  border-bottom: 1px solid var(--color-beige);
+}
+
+.document-links a {
+  position: relative;
+  display: block;
+  padding: 28px 48px;
+  text-decoration: none;
+  font-weight: 300;
+  transition: color 0.2s;
+}
+
+/* Pil i højre side */
+.document-links a::after {
+  content: "↗";
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.25rem;
+}
+
+.document-links a:hover {
+  color: var(--color-hover);
+}
+
+.document-links a:focus-visible {
+  outline: 3px solid var(--color-hover);
+  outline-offset: -3px;
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+.footer-illustration {
+  width: 100%;
+  margin-bottom: 48px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 32px;
+  padding-bottom: 48px;
+  align-items: start;
+}
+
+.footer-grid h2 {
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.footer-grid address,
+.footer-grid li,
+.footer-grid a {
+  font-size: 0.8125rem;
+  font-style: normal;
+  line-height: 1.6;
+  color: var(--color-gray);
+}
+
+.footer-grid ul {
+  list-style: none;
+}
+
+.footer-grid strong {
+  color: var(--color-cream);
+  text-transform: uppercase;
+}
+
+.footer-grid a {
+  text-decoration: none;
+}
+
+.footer-grid a:hover {
+  color: var(--color-hover);
+}
+
+/* Sociale ikoner */
+.social-links {
+  display: flex;
+  gap: 8px;
+}
+
+.social-links img {
+  width: 24px;
+  height: 24px;
+}
+
+/* ==========================================================
+   RESPONSIV
+   ========================================================== */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  main {
+    padding-top: 24px;
+  }
+
+  main > section {
+    margin-bottom: 72px;
+  }
+
+  .donation-section,
+  .faq-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .donation-text h1 {
+    margin-bottom: 32px;
+  }
+
+  .donation-form {
+    padding: 28px 20px 20px;
+    border-radius: 28px;
+  }
+
+  .faq-figure {
+    max-width: 100%;
+  }
+
+  .transparency-section h2 {
+    font-size: 1.75rem;
+  }
+
+  .document-links a {
+    padding: 20px 40px 20px 8px;
+    text-align: left;
+  }
+
+  .document-links a::after {
+    right: 8px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Menu: lidt mindre afstand, så den kan være på mobil */
+  .menu {
+    gap: 12px;
+  }
+
+  .menu a {
+    font-size: 0.75rem;
+  }
+
+  .menu .menu-cta {
+    padding: 8px 12px;
+  }
+}
