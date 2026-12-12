@@ -76,7 +76,7 @@ a {
 /* Vigtigt guys – husk at bruge class="container" i jeres HTML,
 så vi får samme indholdsbredde og afstand til kanten på alle sider. */
 .container {
-  max-width: 1280px;
+  max-width: 1500px;
   margin: 0 auto;
   padding: 0 64px;
 }
@@ -87,3 +87,47 @@ så vi får samme indholdsbredde og afstand til kanten på alle sider. */
     padding: 0 20px;
   }
 }
+
+/* FÆLLES HEADER ⬇ */
+/* Placerer logoet til venstre og navigationen til højre */
+header.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+/* Størrelse på logo */
+.logo img {
+  height: 56px;
+  width: auto;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+/* Styling af navigationens links */
+.menu a {
+  color: var(--color-cream);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Hover-effekt på menupunkterne */
+.menu a:hover {
+  color: var(--color-hover);
+}
+
+/* Det mangler vi:
+- Fælles knapper og hover-effekter
+- Mobilmenu
+- Fælles footer
+- Responsive skriftstørrelser til mobil */
