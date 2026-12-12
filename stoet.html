@@ -2,14 +2,13 @@
 <html lang="da">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Stoet os Groenne Boenner</title>
-    <link rel="stylesheet" href="css/stoet.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Støt os | Grønne Bønner</title>
     <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/stoet.css" />
   </head>
   <body>
-    <!-- HEADER -->
-    <header>
+    <header class="container">
       <a href="index.html" class="logo">
         <img src="img/logo.svg" alt="Grønne Bønner – til forsiden" />
       </a>
@@ -25,23 +24,23 @@
     </header>
 
     <!-- MAIN -->
-    <main>
-      <!-- Section 1: Donation (grid 1fr 1fr) -->
+    <main class="container">
+      <!-- Sektion 1: Donation -->
       <section class="donation-section">
         <div class="donation-text">
           <h2>Vi eksisterer, fordi fællesskabet støtter os.</h2>
           <h1>Støt med hvad du kan, hvis du kan.</h1>
           <p>Grønne Bønner er 100% donationsfinansieret. Din støtte holder dørene åbne og drømmen om et grønnere landbrug i live.</p>
-          <a href="#faq" class="question-link">Har du spørgsmål?</a>
+          <a href="#faq" class="faq-link">Har du spørgsmål?</a>
         </div>
 
-        <section class="donation-form-wrapper">
+        <section>
           <form class="donation-form" action="#" method="post">
             <h2>Støt os</h2>
 
-            <!-- Beløb (flexbox) -->
             <fieldset class="amount">
               <legend>Vælg beløb:</legend>
+
               <input type="radio" name="amount" id="amount-50" value="50" />
               <label for="amount-50">50 kr.</label>
 
@@ -58,68 +57,123 @@
               <label for="amount-other">Andet beløb</label>
             </fieldset>
 
-            <!-- Betaling -->
             <fieldset class="payment">
               <legend class="visually-hidden">Betalingsmetode</legend>
-              <div>
-                <input type="radio" name="payment" id="pay-mobilepay" value="mobilepay" checked />
-                <label for="pay-mobilepay">MobilePay</label>
-              </div>
-              <div>
-                <input type="radio" name="payment" id="pay-card" value="card" />
-                <label for="pay-card">Betalingskort</label>
-              </div>
-              <div>
-                <input type="radio" name="payment" id="pay-transfer" value="transfer" />
-                <label for="pay-transfer">Bankoverførsel</label>
-              </div>
+
+              <label>
+                <input type="radio" name="payment" value="mobilepay" checked />
+                MobilePay
+              </label>
+              <label>
+                <input type="radio" name="payment" value="card" />
+                Betalingskort
+              </label>
+              <label>
+                <input type="radio" name="payment" value="transfer" />
+                Bankoverførsel
+              </label>
             </fieldset>
 
-            <!-- Frekvens -->
             <fieldset class="frequency">
               <legend>Støt:</legend>
-              <input type="radio" name="frequency" id="freq-monthly" value="monthly" checked />
-              <label for="freq-monthly">Månedligt</label>
 
-              <input type="radio" name="frequency" id="freq-once" value="once" />
-              <label for="freq-once">Én gang</label>
+              <label>
+                <input type="radio" name="frequency" value="monthly" checked />
+                Månedligt
+              </label>
+              <label>
+                <input type="radio" name="frequency" value="once" />
+                Én gang
+              </label>
             </fieldset>
 
-            <!-- Personlige oplysninger -->
             <div class="personal-info">
               <h3>Dine oplysninger:</h3>
 
-              <label for="name" class="visually-hidden">Navn</label>
-              <input type="text" id="name" name="name" placeholder="Navn*" required />
+              <label for="navn" class="visually-hidden">Navn</label>
+              <input type="text" id="navn" name="navn" placeholder="Navn*" required />
 
               <label for="email" class="visually-hidden">E-mail</label>
               <input type="email" id="email" name="email" placeholder="E-mail*" required />
 
-              <label for="phone" class="visually-hidden">Telefon</label>
-              <input type="tel" id="phone" name="phone" placeholder="Telefon*" required />
+              <label for="telefon" class="visually-hidden">Telefon</label>
+              <input type="tel" id="telefon" name="telefon" placeholder="Telefon*" required />
             </div>
 
-            <label for="message" class="visually-hidden"></label>
-            <textarea id="message" name="message" rows="3" placeholder="Send en hilsen med din donation"></textarea>
+            <label for="hilsen" class="visually-hidden">Hilsen</label>
+            <textarea id="hilsen" name="hilsen" rows="3" placeholder="Send en hilsen med din donation"></textarea>
 
-            <div class="terms">
-              <input type="checkbox" id="terms" name="terms" required />
-              <label for="terms">
-                Jeg har læst og accepterer Grønne Bønners
-                <a href="betalingsbetingelser.html">betalingsbetingelser</a> *
-              </label>
-            </div>
+            <label class="terms">
+              <input type="checkbox" name="terms" required />
+              Jeg har læst og accepterer Grønne Bønners
+              <a href="#">betalingsbetingelser</a> *
+            </label>
 
-            <p class="privacy-note">
-              Vi behandler dine personoplysninger dels efter den gældende EU persondataforordning og dels efter den danske persondatalov. Læs venligst vores
-              <a href="persondatapolitik.html">persondatapolitik</a>.
-            </p>
+            <p class="privacy">Vi behandler dine personoplysninger dels efter den gældende EU-persondataforordning og dels efter den danske persondatalov. Læs venligst vores <a href="#">persondatapolitik</a>.</p>
 
             <button type="submit">Støt med 250 kr.</button>
-            <p class="secure-note">Sikker betaling via…</p>
+
+            <p class="secure">Sikker betaling via…</p>
           </form>
         </section>
       </section>
+
+      <!-- Sektion 2: FAQ -->
+      <section class="faq-section" id="faq">
+        <div class="faq-content">
+          <h2>Har du spørgsmål?</h2>
+
+          <details>
+            <summary>Hvad går min donation til?</summary>
+            <p>Svar kommer her.</p>
+          </details>
+
+          <details>
+            <summary>Hvorfor er Grønne Bønner afhængig af donationer?</summary>
+            <p>Svar kommer her.</p>
+          </details>
+
+          <details>
+            <summary>Hvor meget kan jeg støtte med?</summary>
+            <p>Svar kommer her.</p>
+          </details>
+
+          <details>
+            <summary>Virksomheder, foreninger og fonde</summary>
+            <p>Svar kommer her.</p>
+          </details>
+
+          <details>
+            <summary>Kan vi lære jer bedre at kende, inden vi støtter?</summary>
+            <p>Svar kommer her.</p>
+          </details>
+
+          <p>Fik du ikke svar på dit spørgsmål eller er du nysgerrig på andet?</p>
+          <a href="kontakt.html" class="btn-kontakt">Kontakt</a>
+        </div>
+
+        <img src="img/faq.jpg" alt="Medarbejder siddende ved siden af grøntsager og blomster" class="faq-img" />
+      </section>
+
+      <!-- Sektion 3: Gennemsigtighed -->
+      <section class="transparency-section">
+        <h2>Hvad går støtten til?</h2>
+        <p>Grønne Bønner er finansieret af fællesskabet. Derfor ønsker vi også at give dig indblik i vores økonomi og organisation.</p>
+
+        <ul class="document-links">
+          <li>
+            <a href="#">Grønne Bønners ugentlige bankkonto udskrifter</a>
+          </li>
+          <li>
+            <a href="#">Grønne Bønners driftsbudget 2024</a>
+          </li>
+          <li>
+            <a href="#">Grønne Bønners gældende vedtægter</a>
+          </li>
+        </ul>
+      </section>
     </main>
+
+    <footer class="container"></footer>
   </body>
 </html>

@@ -149,7 +149,7 @@ header.container {
 /* Hover-effekt på Støt os-knappen */
 .menu .menu-cta:hover {
   background-color: var(--color-hover);
-  color: var(--color-green);
+  color: var(--color-yellow);
 }
 
 /* Det mangler vi:
