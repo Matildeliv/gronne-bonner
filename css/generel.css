@@ -23,29 +23,29 @@ Fælles variabler, som kan genbruges på alle sider
   --font-body: "Merriweather Sans", sans-serif;
 }
 
-/* Skillelinje mellem sektionerne. I vælger selv, om I vil bruge den.
-Indsæt blot <hr> i jeres HTML dér, hvor I ønsker en skillelinje.*/
-hr {
-  border: none;
-  border-top: 1px solid var(--color-beige);
-  margin: 48px 0;
-}
-
-/* CSS-reset: Fjerner browserens standardafstande og sikrer ensartet beregning af elementernes størrelse */
+/* CSS-reset: Fjerner browserens standardafstande */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Fælles billedindstillinger: Sikrer, at billeder tilpasser sig deres container og bevarer deres proportioner */
+/* Fælles billedindstillinger */
 img {
   max-width: 100%;
   height: auto;
   display: block;
 }
 
-/* ============================================================================ 
+/* Skillelinje mellem sektionerne. I vælger selv, om I vil bruge den.
+Indsæt blot <hr> i jeres HTML dér, hvor I ønsker en skillelinje. */
+hr {
+  border: none;
+  border-top: 1px solid var(--color-beige);
+  margin: 80px 0;
+}
+
+/* ============================================================================
 Grundindstillinger for alle sider: Baggrundsfarve, tekstfarve og skrifttype mm.
 =============================================================================== */
 body {
@@ -70,7 +70,7 @@ h2 {
   font-weight: 300;
   font-size: 2rem;
   line-height: 1.2;
-  margin-bottom: 16px;
+  margin-bottom: 24px;
 }
 
 /* Brødtekst */
@@ -80,6 +80,21 @@ p {
   font-size: 1rem;
   line-height: 1.5;
   margin-bottom: 16px;
+}
+
+/* Små overskrifter over hovedoverskrifter.
+Brug class="underoverskrift" i HTML. */
+.underoverskrift {
+  font-family: var(--font-subheading);
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+/* Fælles styling af fotokreditering */
+figcaption {
+  font-size: 0.75rem;
+  text-align: right;
+  margin-top: 8px;
 }
 
 /* Links: Arver tekstfarven fra det omkringliggende element */
@@ -99,13 +114,13 @@ så vi får samme indholdsbredde og afstand til kanten på alle sider. */
 /* Fælles afstand fra menuen til indholdet og fra indholdet til footeren */
 main.container {
   padding-top: 64px;
-  padding-bottom: 96px;
+  padding-bottom: 120px;
 }
 
 /* Mindre afstande på mobil */
 @media (max-width: 768px) {
   .container {
-    padding: 0 20px;
+    padding: 0 24px;
   }
 
   main.container {
@@ -122,8 +137,8 @@ header.container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-top: 25px;
-  padding-bottom: 25px;
+  padding-top: 24px;
+  padding-bottom: 24px;
 }
 
 /* Størrelse på logo */
@@ -164,7 +179,7 @@ header.container {
   display: inline-block;
   background-color: var(--color-yellow);
   color: var(--color-brown);
-  padding: 10px 20px;
+  padding: 8px 24px;
   border-radius: 6px;
 }
 
@@ -196,6 +211,11 @@ Fælles CTA-knapper
   color: var(--color-green);
 }
 
+/* Ekstra afstand til CTA-knapper, der står direkte efter brødtekst */
+p + .btn-primær {
+  margin-top: 8px;
+}
+
 /* ==========
 FÆLLES FOOTER 
 ============= */
@@ -217,7 +237,7 @@ FÆLLES FOOTER
   font-weight: 800;
   font-size: 0.875rem;
   text-transform: uppercase;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
 
 .footer-grid address,
