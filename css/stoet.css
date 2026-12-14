@@ -161,6 +161,21 @@ main > section {
   outline: 3px solid var(--color-hover);
   outline-offset: 2px;
 }
+/* --- Felt til valgfrit beløb --- */
+.other-amount {
+  width: 100%;
+}
+
+.other-amount[hidden] {
+  display: none;
+}
+
+.other-amount input {
+  width: 100%;
+  border: 1px solid var(--color-brown);
+  border-radius: 999px;
+  padding: 16px 20px;
+}
 
 /* --- Betaling og frekvens --- */
 .payment,

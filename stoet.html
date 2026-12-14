@@ -6,7 +6,7 @@
     <title>Støt os | Grønne Bønner</title>
     <link rel="stylesheet" href="css/generel.css" />
     <link rel="stylesheet" href="css/stoet.css" />
-    <script src="js/stoet.js" defer></script>
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <header class="container">
@@ -48,7 +48,7 @@
               <input type="radio" name="amount" id="amount-100" value="100" />
               <label for="amount-100">100 kr.</label>
 
-              <input type="radio" name="amount" id="amount-250" value="250" checked />
+              <input type="radio" name="amount" id="amount-250" value="250" />
               <label for="amount-250">250 kr.</label>
 
               <input type="radio" name="amount" id="amount-500" value="500" />
@@ -56,13 +56,18 @@
 
               <input type="radio" name="amount" id="amount-other" value="other" />
               <label for="amount-other">Andet beløb</label>
+
+              <!-- NYT: Felt til valgfrit beløb -->
+              <div class="other-amount" id="other-amount" hidden>
+                <input type="number" id="amount-custom" name="amount-custom" min="1" placeholder="Indtast valgfrit beløb i kr." />
+              </div>
             </fieldset>
 
             <fieldset class="payment">
               <legend class="visually-hidden">Betalingsmetode</legend>
 
               <label>
-                <input type="radio" name="payment" value="mobilepay" checked />
+                <input type="radio" name="payment" value="mobilepay" />
                 MobilePay
               </label>
               <label>
@@ -79,7 +84,7 @@
               <legend>Støt:</legend>
 
               <label>
-                <input type="radio" name="frequency" value="monthly" checked />
+                <input type="radio" name="frequency" value="monthly" />
                 Månedligt
               </label>
               <label>
@@ -112,7 +117,7 @@
 
             <p class="privacy">Vi behandler dine personoplysninger dels efter den gældende EU-persondataforordning og dels efter den danske persondatalov. Læs venligst vores <a href="#">persondatapolitik</a>.</p>
 
-            <button type="submit">Støt med 250 kr.</button>
+            <button type="submit">Støt nu</button>
 
             <p class="secure">Sikker betaling via…</p>
           </form>
