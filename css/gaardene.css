@@ -1,1 +1,50 @@
+/* Grid med antal jordbrug til venstre og listen til højre */
+.partners-grid {
+  display: grid;
+  grid-template-columns: 1fr 5fr;
+  align-items: center;
+  gap: 40px;
+  margin-top: 80px;
+}
 
+/* Fordeler jordbrugene i tre lige brede kolonner */
+.partners-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(10, auto);
+  grid-auto-flow: column;
+  column-gap: 24px;
+  list-style: none;
+}
+
+/* Afstand og skillelinje under hvert jordbrug */
+.partners-list li {
+  padding: 14px 0 8px;
+  border-bottom: 1px solid var(--color-gray);
+  font-size: 1rem;
+}
+
+/* Fjerner standardunderstregning på links */
+.partners-list a {
+  text-decoration: none;
+}
+
+.partners-list a:hover {
+  color: var(--color-hover);
+}
+
+/* Lodret skillelinje ved antallet af jordbrug */
+.partners-count {
+  border-right: 1px solid var(--color-gray);
+  padding: 20px 50px 20px 0;
+  justify-self: start;
+}
+
+/* Det store tal: antal jordbrug */
+.count {
+  font-family: var(--font-subheading);
+  font-size: 5rem;
+  color: var(--color-gray);
+  line-height: 1;
+  margin-bottom: 20px;
+}
