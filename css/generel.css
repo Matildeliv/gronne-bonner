@@ -152,8 +152,67 @@ header.container {
   color: var(--color-yellow);
 }
 
+/* FOOTER */
+.footer-illustration {
+  width: 100%;
+  margin-bottom: 48px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 32px;
+  padding-bottom: 48px;
+  align-items: start;
+}
+
+.footer-grid h2 {
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.footer-grid address,
+.footer-grid li,
+.footer-grid a {
+  font-size: 0.8125rem;
+  font-style: normal;
+  line-height: 1.6;
+  color: var(--color-gray);
+}
+
+.footer-grid ul {
+  list-style: none;
+}
+
+.footer-grid strong {
+  color: var(--color-cream);
+  text-transform: uppercase;
+}
+
+.footer-grid a {
+  text-decoration: none;
+}
+
+.footer-grid a:hover {
+  color: var(--color-hover);
+}
+
+/* Sociale ikoner */
+.social-links {
+  display: flex;
+  gap: 8px;
+}
+
+.social-links img {
+  width: 24px;
+  height: 24px;
+}
+
 /* Det mangler vi:
 - Fælles knapper og hover-effekter
 - Mobilmenu
-- Fælles footer
-- Responsive skriftstørrelser til mobil */
+- Fælles footer hover på adresse + indsæt link til maps i html
+- Responsive skriftstørrelser til mobil */ 
