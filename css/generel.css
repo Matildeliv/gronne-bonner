@@ -175,7 +175,7 @@ Fælles CTA-knapper
 }
 
 /* Hover-effekt på CTA-knappen */
-.btn-primary:hover {
+.btn-primær:hover {
   background-color: var(--color-hover);
   color: var(--color-green);
 }
