@@ -477,6 +477,61 @@ main > section {
   outline-offset: -3px;
 }
 
+/*Modal vindue efter udfyldt formular*/
+/* --- Tak-modal --- */
+.thanks-modal {
+  margin: auto; /* centrerer modalen */
+  width: min(560px, calc(100% - 32px));
+  padding: 48px 32px 40px;
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  border: none;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.thanks-modal[open] {
+  animation: pop-in 0.25s ease-out;
+}
+
+/* Mørk baggrund bag modalen */
+.thanks-modal::backdrop {
+  background-color: var(--color-green);
+  opacity: 0.8;
+}
+
+.thanks-img {
+  width: 140px;
+  margin: 0 auto 24px;
+}
+
+.thanks-modal h1 {
+  color: var(--color-brown);
+}
+
+.thanks-close {
+  background-color: var(--color-brown);
+  color: var(--color-beige);
+  border: none;
+  border-radius: 8px;
+  padding: 18px 56px;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.thanks-close:hover {
+  background-color: var(--color-hover);
+  color: var(--color-brown);
+}
+
+.thanks-close:focus-visible {
+  outline: 3px solid var(--color-hover);
+  outline-offset: 2px;
+}
+
 /* ==========================================================
    RESPONSIV
    ========================================================== */
