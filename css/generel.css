@@ -96,9 +96,10 @@ så vi får samme indholdsbredde og afstand til kanten på alle sider. */
   padding: 0 64px;
 }
 
-/* Fælles afstand mellem headerens skillelinje og sidens indhold */
+/* Fælles afstand fra menuen til indholdet og fra indholdet til footeren */
 main.container {
   padding-top: 64px;
+  padding-bottom: 96px;
 }
 
 /* Mindre afstande på mobil */
@@ -109,6 +110,7 @@ main.container {
 
   main.container {
     padding-top: 32px;
+    padding-bottom: 48px;
   }
 }
 
