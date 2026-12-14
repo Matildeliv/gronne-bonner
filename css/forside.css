@@ -1,4 +1,27 @@
+.sektion_1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
 .grid_1-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
+}
+
+.sektion_2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding-top: 80px;
+}
+
+h2 {
+  padding-top: 40px;
+}
+
+.aaben {
+  object-fit: contain;
+  width: 337px;
+  padding-top: 30px;
 }

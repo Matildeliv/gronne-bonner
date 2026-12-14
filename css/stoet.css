@@ -42,34 +42,12 @@ main > section {
   align-items: start;
 }
 
-/* Tekst til venstre */
-.donation-text {
-  padding-top: 16px;
-  max-width: 480px;
-}
-
-.donation-text h2 {
-  font-size: 1.75rem;
-  margin-bottom: 40px;
-}
-
-.donation-text h1 {
-  text-transform: uppercase;
-  margin-bottom: 64px;
-}
-
-.donation-text p {
-  max-width: 420px;
-  margin-bottom: 12px;
-}
-
 /* "Har du spørgsmål?" med pil */
 .faq-link {
   display: inline-flex;
   align-items: center;
   gap: 12px;
   text-decoration: none;
-  font-weight: 300;
 }
 
 .faq-link::after {
@@ -83,7 +61,7 @@ main > section {
   color: var(--color-hover);
 }
 
-/* Formularkort til højre */
+/* Formular til højre */
 .donation-form {
   background-color: var(--color-cream);
   color: var(--color-brown);
@@ -160,6 +138,21 @@ main > section {
 .amount input[type="radio"]:focus-visible + label {
   outline: 3px solid var(--color-hover);
   outline-offset: 2px;
+}
+/* --- Felt til valgfrit beløb --- */
+.other-amount {
+  width: 100%;
+}
+
+.other-amount[hidden] {
+  display: none;
+}
+
+.other-amount input {
+  width: 100%;
+  border: 1px solid var(--color-brown);
+  border-radius: 999px;
+  padding: 16px 20px;
 }
 
 /* --- Betaling og frekvens --- */
@@ -294,11 +287,6 @@ main > section {
   max-width: 560px;
 }
 
-.faq-content h2 {
-  font-size: 1.75rem;
-  margin-bottom: 32px;
-}
-
 /* Ét spørgsmål */
 .faq-content details {
   border-top: 1px solid var(--color-beige);
@@ -397,22 +385,13 @@ main > section {
 }
 
 /* ==========================================================
-   SEKTION 3: GENNEMSIGTIGHED (én centreret kolonne)
+   SEKTION 3: (centreret kolonne)
    ========================================================== */
 .transparency-section {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-}
-
-.transparency-section h2 {
-  font-family: var(--font-heading);
-  font-weight: 400;
-  font-size: 2.25rem;
-  text-transform: uppercase;
-  color: var(--color-cream);
-  margin-bottom: 8px;
 }
 
 .transparency-section > p {
@@ -462,65 +441,59 @@ main > section {
   outline-offset: -3px;
 }
 
-/* ==========================================================
-   FOOTER
-   ========================================================== */
-.footer-illustration {
-  width: 100%;
-  margin-bottom: 48px;
+/*Modal vindue efter udfyldt formular*/
+/* --- Tak-modal --- */
+.thanks-modal {
+  margin: auto; /* centrerer modalen */
+  width: min(560px, calc(100% - 32px));
+  padding: 48px 32px 40px;
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  border: none;
+  border-radius: 12px;
+  text-align: center;
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 32px;
-  padding-bottom: 48px;
-  align-items: start;
+.thanks-modal[open] {
+  animation: pop-in 0.25s ease-out;
 }
 
-.footer-grid h2 {
-  font-family: var(--font-body);
-  font-weight: 800;
-  font-size: 0.875rem;
+/* Mørk baggrund bag modalen */
+.thanks-modal::backdrop {
+  background-color: var(--color-green);
+  opacity: 0.8;
+}
+
+.thanks-img {
+  width: 140px;
+  margin: 0 auto 24px;
+}
+
+.thanks-modal h1 {
+  color: var(--color-brown);
+}
+
+.thanks-close {
+  background-color: var(--color-brown);
+  color: var(--color-beige);
+  border: none;
+  border-radius: 8px;
+  padding: 18px 56px;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
   text-transform: uppercase;
-  margin-bottom: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s;
 }
 
-.footer-grid address,
-.footer-grid li,
-.footer-grid a {
-  font-size: 0.8125rem;
-  font-style: normal;
-  line-height: 1.6;
-  color: var(--color-gray);
+.thanks-close:hover {
+  background-color: var(--color-hover);
+  color: var(--color-brown);
 }
 
-.footer-grid ul {
-  list-style: none;
-}
-
-.footer-grid strong {
-  color: var(--color-cream);
-  text-transform: uppercase;
-}
-
-.footer-grid a {
-  text-decoration: none;
-}
-
-.footer-grid a:hover {
-  color: var(--color-hover);
-}
-
-/* Sociale ikoner */
-.social-links {
-  display: flex;
-  gap: 8px;
-}
-
-.social-links img {
-  width: 24px;
-  height: 24px;
+.thanks-close:focus-visible {
+  outline: 3px solid var(--color-hover);
+  outline-offset: 2px;
 }
 
 /* ==========================================================
