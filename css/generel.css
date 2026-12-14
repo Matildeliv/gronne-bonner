@@ -96,10 +96,19 @@ så vi får samme indholdsbredde og afstand til kanten på alle sider. */
   padding: 0 64px;
 }
 
-/* Mindre afstand til kanten på mobil */
+/* Fælles afstand mellem headerens skillelinje og sidens indhold */
+main.container {
+  padding-top: 64px;
+}
+
+/* Mindre afstande på mobil */
 @media (max-width: 768px) {
   .container {
     padding: 0 20px;
+  }
+
+  main.container {
+    padding-top: 32px;
   }
 }
 
@@ -136,6 +145,11 @@ header.container {
   font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
+}
+
+/* skillelinje under headeren */
+header.container {
+  border-bottom: 1px solid rgba(235, 215, 174, 0.2);
 }
 
 /* Hover-effekt på menupunkterne */
