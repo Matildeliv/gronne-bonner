@@ -4,7 +4,9 @@
 /* Import af Merriweather Sans fra Google Fonts */
 @import url("https://fonts.googleapis.com/css2?family=Merriweather+Sans:wght@300;400;500;600;700;800&display=swap");
 
-/* Fælles variabler, som kan genbruges på alle sider */
+/* ==============================================
+Fælles variabler, som kan genbruges på alle sider 
+================================================= */
 :root {
   /* Farvevariabler */
   --color-brown: #3d231b;
@@ -43,7 +45,9 @@ img {
   display: block;
 }
 
-/* Grundindstillinger for alle sider: Baggrundsfarve, tekstfarve og skrifttype */
+/* ============================================================================ 
+Grundindstillinger for alle sider: Baggrundsfarve, tekstfarve og skrifttype mm.
+=============================================================================== */
 body {
   background-color: var(--color-green);
   color: var(--color-cream);
@@ -99,7 +103,9 @@ så vi får samme indholdsbredde og afstand til kanten på alle sider. */
   }
 }
 
-/* FÆLLES HEADER ⬇ */
+/* ============= 
+FÆLLES HEADER ⬇ 
+================ */
 /* Placerer logoet til venstre og navigationen til højre */
 header.container {
   display: flex;
@@ -152,7 +158,31 @@ header.container {
   color: var(--color-yellow);
 }
 
-/* FOOTER */
+/* ===============
+Fælles CTA-knapper
+================== */
+.btn-primær {
+  display: inline-block;
+  background-color: var(--color-yellow);
+  color: var(--color-brown);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 16px 40px;
+  border-radius: 6px;
+}
+
+/* Hover-effekt på CTA-knappen */
+.btn-primary:hover {
+  background-color: var(--color-hover);
+  color: var(--color-green);
+}
+
+/* ==========
+FÆLLES FOOTER 
+============= */
 .footer-illustration {
   width: 100%;
   margin-bottom: 48px;
@@ -215,4 +245,5 @@ header.container {
 - Fælles knapper og hover-effekter
 - Mobilmenu
 - Fælles footer hover på adresse + indsæt link til maps i html
-- Responsive skriftstørrelser til mobil */ 
+- Responsive skriftstørrelser til mobil 
+- respontiv menu og footer til mobil*/
