@@ -223,6 +223,27 @@ p + .btn-primær {
   margin-top: 8px;
 }
 
+/* Sekundær CTA-knap */
+.btn-sekundær {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--color-yellow);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 12px 16px;
+  border: 2px solid var(--color-yellow);
+  border-radius: 4px;
+}
+
+/* Hover-effekt på sekundær CTA-knap */
+.btn-sekundær:hover {
+  color: var(--color-hover);
+  border-color: var(--color-hover);
+}
+
 /* ==========
 FÆLLES FOOTER 
 ============= */
