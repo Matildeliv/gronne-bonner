@@ -1,4 +1,17 @@
+.sektion_1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
 .grid_1-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
+}
+
+img {
+  object-fit: contain;
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
