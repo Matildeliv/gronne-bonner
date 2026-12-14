@@ -161,7 +161,7 @@ header.container {
 /* ===============
 Fælles CTA-knapper
 ================== */
-.btn-primary {
+.btn-primær {
   display: inline-block;
   background-color: var(--color-yellow);
   color: var(--color-brown);
