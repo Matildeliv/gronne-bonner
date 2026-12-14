@@ -42,34 +42,12 @@ main > section {
   align-items: start;
 }
 
-/* Tekst til venstre */
-.donation-text {
-  padding-top: 16px;
-  max-width: 480px;
-}
-
-.donation-text h2 {
-  font-size: 1.75rem;
-  margin-bottom: 40px;
-}
-
-.donation-text h1 {
-  text-transform: uppercase;
-  margin-bottom: 64px;
-}
-
-.donation-text p {
-  max-width: 420px;
-  margin-bottom: 12px;
-}
-
 /* "Har du spørgsmål?" med pil */
 .faq-link {
   display: inline-flex;
   align-items: center;
   gap: 12px;
   text-decoration: none;
-  font-weight: 300;
 }
 
 .faq-link::after {
@@ -83,7 +61,7 @@ main > section {
   color: var(--color-hover);
 }
 
-/* Formularkort til højre */
+/* Formular til højre */
 .donation-form {
   background-color: var(--color-cream);
   color: var(--color-brown);
@@ -309,11 +287,6 @@ main > section {
   max-width: 560px;
 }
 
-.faq-content h2 {
-  font-size: 1.75rem;
-  margin-bottom: 32px;
-}
-
 /* Ét spørgsmål */
 .faq-content details {
   border-top: 1px solid var(--color-beige);
@@ -412,22 +385,13 @@ main > section {
 }
 
 /* ==========================================================
-   SEKTION 3: GENNEMSIGTIGHED (én centreret kolonne)
+   SEKTION 3: (centreret kolonne)
    ========================================================== */
 .transparency-section {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-}
-
-.transparency-section h2 {
-  font-family: var(--font-heading);
-  font-weight: 400;
-  font-size: 2.25rem;
-  text-transform: uppercase;
-  color: var(--color-cream);
-  margin-bottom: 8px;
 }
 
 .transparency-section > p {
