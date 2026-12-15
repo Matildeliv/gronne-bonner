@@ -196,6 +196,68 @@ header.container {
   color: var(--color-yellow);
 }
 
+/* Skjuler burgermenuen på desktop */
+.burgermenu {
+  display: none;
+}
+
+/* Responsiv header og navigation på mobil */
+@media (max-width: 768px) {
+  header.container {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    position: relative;
+  }
+
+  /* Mindre logo på mobil */
+  .logo img {
+    height: 40px;
+  }
+
+  /* Viser burgermenuen på mobil */
+  .burgermenu {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: auto;
+  }
+
+  /* De tre streger i burgermenuen */
+  .burgermenu span {
+    width: 28px;
+    height: 2px;
+    background-color: var(--color-beige);
+  }
+
+  /* Skjuler menuen, indtil burgermenuen åbnes */
+  .menu {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 24px;
+    background-color: var(--color-green);
+    z-index: 10;
+  }
+
+  /* Viser menuen, når den er aktiv */
+  .menu.active {
+    display: flex;
+  }
+
+  /* Skriftstørrelse på menupunkter på mobil */
+  .menu a {
+    font-size: 1.25rem;
+  }
+}
+
 /* ===============
 Fælles CTA-knapper
 ================== */
@@ -306,8 +368,6 @@ FÆLLES FOOTER
 }
 
 /* Det mangler vi:
-- Fælles knapper og hover-effekter
 - Mobilmenu
-- Fælles footer hover på adresse + indsæt link til maps i html
 - Responsive skriftstørrelser til mobil 
 - respontiv menu og footer til mobil*/
