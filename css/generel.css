@@ -102,8 +102,8 @@ a {
   color: inherit;
 }
 
-/* Fælles container: Begrænser indholdets bredde og sikrer ensartet afstand til skærmens kanter */
-/* VIGTIGT – husk at bruge class="container" i jeres HTML,
+/* Fælles container: Begrænser indholdets bredde og sikrer ensartet afstand til skærmens kanter.
+VIGTIGT – husk at bruge class="container" i jeres HTML,
 så vi får samme indholdsbredde og afstand til kanten på alle sider. */
 .container {
   max-width: 1500px;
@@ -117,21 +117,10 @@ main.container {
   padding-bottom: 120px;
 }
 
-/* Mindre afstande på mobil */
-@media (max-width: 768px) {
-  .container {
-    padding: 0 24px;
-  }
-
-  main.container {
-    padding-top: 32px;
-    padding-bottom: 48px;
-  }
-}
-
 /* ============= 
 FÆLLES HEADER ⬇ 
 ================ */
+
 /* Placerer logoet til venstre og navigationen til højre */
 header.container {
   display: flex;
@@ -139,6 +128,7 @@ header.container {
   align-items: center;
   padding-top: 24px;
   padding-bottom: 24px;
+  border-bottom: 1px solid rgba(235, 215, 174, 0.2);
 }
 
 /* Størrelse på logo */
@@ -147,6 +137,7 @@ header.container {
   width: auto;
 }
 
+/* Navigationens layout */
 .menu {
   display: flex;
   align-items: center;
@@ -162,11 +153,6 @@ header.container {
   font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
-}
-
-/* skillelinje under headeren */
-header.container {
-  border-bottom: 1px solid rgba(235, 215, 174, 0.2);
 }
 
 /* Hover-effekt på menupunkterne */
@@ -201,68 +187,11 @@ header.container {
   display: none;
 }
 
-/* Responsiv header og navigation på mobil */
-@media (max-width: 768px) {
-  header.container {
-    padding-top: 16px;
-    padding-bottom: 16px;
-    position: relative;
-  }
-
-  /* Mindre logo på mobil */
-  .logo img {
-    height: 40px;
-  }
-
-  /* Viser burgermenuen på mobil */
-  .burgermenu {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    margin-left: auto;
-  }
-
-  /* De tre streger i burgermenuen */
-  .burgermenu span {
-    width: 28px;
-    height: 2px;
-    background-color: var(--color-beige);
-  }
-
-  /* Skjuler menuen, indtil burgermenuen åbnes */
-  .menu {
-    display: none;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 24px;
-    position: absolute;
-    top: 100%;
-    right: 20px;
-    width: 220px;
-    padding: 24px;
-    background-color: var(--color-green);
-    border: 1px solid var(--color-beige);
-    border-radius: 6px;
-    z-index: 10;
-  }
-
-  /* Viser menuen, når den er aktiv */
-  .menu.active {
-    display: flex;
-  }
-
-  /* Skriftstørrelse på menupunkter på mobil */
-  .menu a {
-    font-size: 1rem;
-  }
-}
-
 /* ===============
 Fælles CTA-knapper
 ================== */
+
+/* Primær CTA-knap */
 .btn-primær {
   font-family: var(--font-heading);
   display: inline-block;
@@ -280,11 +209,6 @@ Fælles CTA-knapper
 .btn-primær:hover {
   background-color: var(--color-hover);
   color: var(--color-green);
-}
-
-/* Ekstra afstand til CTA-knapper, der står direkte efter brødtekst */
-p + .btn-primær {
-  margin-top: 8px;
 }
 
 /* Sekundær CTA-knap */
@@ -308,14 +232,23 @@ p + .btn-primær {
   border-color: var(--color-hover);
 }
 
+/* Ekstra afstand til CTA-knapper, der står direkte efter brødtekst */
+p + .btn-primær,
+p + .btn-sekundær {
+  margin-top: 8px;
+}
+
 /* ==========
 FÆLLES FOOTER 
 ============= */
+
+/* Landskabsillustration i fuld bredde */
 .footer-illustration {
   width: 100%;
   margin-bottom: 48px;
 }
 
+/* Footerens layout */
 .footer-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -324,6 +257,7 @@ FÆLLES FOOTER
   align-items: start;
 }
 
+/* Footerens overskrifter */
 .footer-grid h2 {
   font-family: var(--font-body);
   font-weight: 800;
@@ -332,6 +266,7 @@ FÆLLES FOOTER
   margin-bottom: 16px;
 }
 
+/* Footerens tekst og links */
 .footer-grid address,
 .footer-grid li,
 .footer-grid a {
@@ -369,6 +304,144 @@ FÆLLES FOOTER
   height: 24px;
 }
 
+/* ==============================================
+FÆLLES RESPONSIVE INDSTILLINGER
+================================================= */
+
+/* Fælles layout, afstande og typografi */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 24px;
+  }
+
+  main.container {
+    padding-top: 32px;
+    padding-bottom: 64px;
+  }
+
+  /* Mindre afstand mellem sektionerne */
+  hr {
+    margin: 48px 0;
+  }
+
+  /* Primære overskrifter */
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+  }
+
+  /* Sekundære overskrifter */
+  h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+  }
+
+  /* Små overskrifter */
+  .underoverskrift {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+}
+
+/* ============================
+Responsiv header og navigation
+=============================== */
+@media (max-width: 768px) {
+  header.container {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    position: relative;
+  }
+
+  /* Mindre logo på mobil */
+  .logo img {
+    height: 40px;
+  }
+
+  /* Viser burgermenuen på mobil */
+  .burgermenu {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: auto;
+  }
+
+  /* De tre streger i burgermenuen */
+  .burgermenu span {
+    width: 28px;
+    height: 2px;
+    background-color: var(--color-beige);
+  }
+
+  /* Styling og placering af dropdown-menuen */
+  .menu {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    position: absolute;
+    top: 100%;
+    right: 24px;
+    width: 220px;
+    padding: 24px;
+    background-color: var(--color-green);
+    border: 1px solid var(--color-beige);
+    border-radius: 6px;
+    z-index: 10;
+  }
+
+  /* Viser menuen, når den er aktiv */
+  .menu.active {
+    display: flex;
+  }
+
+  /* Skriftstørrelse på menupunkter */
+  .menu a {
+    font-size: 1rem;
+  }
+}
+
+/* =====================
+Responsive CTA-knapper
+======================== */
+@media (max-width: 768px) {
+  .btn-primær {
+    padding: 12px 32px;
+  }
+}
+
+/* =================
+Responsiv footer
+==================== */
+
+/* Footerens layout på mindre skærme */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Footerens afstande på mobil */
+@media (max-width: 768px) {
+  /* Mindre afstand under landskabsillustrationen */
+  .footer-illustration {
+    margin-bottom: 32px;
+  }
+
+  /* Mindre afstand mellem footerens elementer */
+  .footer-grid {
+    gap: 24px;
+    padding-bottom: 32px;
+  }
+
+  /* Mindre afstand mellem overskrifter og tekst */
+  .footer-grid h2 {
+    margin-bottom: 8px;
+  }
+}
+
 /* Det mangler vi:
-- Responsive skriftstørrelser til mobil 
-- respontiv menu og footer til mobil*/
+- Responsive skriftstørrelser til mobil */

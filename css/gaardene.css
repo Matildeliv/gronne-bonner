@@ -21,6 +21,20 @@ Sektion 1
   border-radius: 50% 50% 0 0;
 }
 
+/* Responsivt layout på mobil */
+@media (max-width: 768px) {
+  /* Placerer teksten og billedet under hinanden */
+  .sektion-1 {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* Billedet fylder hele kolonnens bredde */
+  .intro-img {
+    width: 100%;
+  }
+}
+
 /* ======
 Sektion 2
 ========= */
