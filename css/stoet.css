@@ -45,7 +45,7 @@ main > section {
 /* "Har du spørgsmål?" med pil */
 .faq-link {
   display: inline-flex;
-  align-items: center;
+  align-items: baseline;
   gap: 12px;
   text-decoration: none;
 }
