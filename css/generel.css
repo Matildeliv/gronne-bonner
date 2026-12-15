@@ -240,10 +240,12 @@ header.container {
     gap: 24px;
     position: absolute;
     top: 100%;
-    left: 0;
-    width: 100%;
+    right: 20px;
+    width: 220px;
     padding: 24px;
     background-color: var(--color-green);
+    border: 1px solid var(--color-beige);
+    border-radius: 6px;
     z-index: 10;
   }
 
@@ -254,7 +256,7 @@ header.container {
 
   /* Skriftstørrelse på menupunkter på mobil */
   .menu a {
-    font-size: 1.25rem;
+    font-size: 1rem;
   }
 }
 
