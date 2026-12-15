@@ -350,12 +350,6 @@ main > section {
   justify-self: center;
 }
 
-.faq-img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-}
-
 .faq-figure figcaption {
   margin-top: 12px;
   font-size: 0.875rem;
@@ -480,14 +474,6 @@ main > section {
    ========================================================== */
 
 @media (max-width: 768px) {
-  main {
-    padding-top: 24px;
-  }
-
-  main > section {
-    margin-bottom: 72px;
-  }
-
   .donation-section,
   .faq-section {
     grid-template-columns: 1fr;
@@ -503,33 +489,8 @@ main > section {
     border-radius: 28px;
   }
 
-  .faq-figure {
-    max-width: 100%;
-  }
-
-  .transparency-section h2 {
-    font-size: 1.75rem;
-  }
-
   .document-links a {
     padding: 20px 40px 20px 8px;
     text-align: left;
-  }
-
-  .document-links a::after {
-    right: 8px;
-  }
-
-  /* Menu: lidt mindre afstand, så den kan være på mobil */
-  .menu {
-    gap: 12px;
-  }
-
-  .menu a {
-    font-size: 0.75rem;
-  }
-
-  .menu .menu-cta {
-    padding: 8px 12px;
   }
 }
