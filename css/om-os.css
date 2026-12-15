@@ -24,7 +24,11 @@ Introduktion, historie og formål
 }
 
 .om-text {
-  align-self: center;
+  align-self: start;
+}
+
+.events-text {
+  align-self: start;
 }
 
 /* Fotokreditering på Om os-siden */
