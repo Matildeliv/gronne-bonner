@@ -76,9 +76,9 @@ h2 {
 /* Brødtekst */
 p {
   font-family: var(--font-body);
-  font-weight: 400;
+  font-weight: 300;
   font-size: 1rem;
-  line-height: 1.5;
+  line-height: 1.6;
   margin-bottom: 16px;
 }
 
