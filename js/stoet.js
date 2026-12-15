@@ -74,4 +74,3 @@ thanksClose.addEventListener("click", () => {
   otherWrapper.hidden = true;
   submitBtn.textContent = "Støt nu";
 });
-

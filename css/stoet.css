@@ -478,11 +478,6 @@ main > section {
 /* ==========================================================
    RESPONSIV
    ========================================================== */
-@media (max-width: 1024px) {
-  .footer-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
 
 @media (max-width: 768px) {
   main {
@@ -523,10 +518,6 @@ main > section {
 
   .document-links a::after {
     right: 8px;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
   }
 
   /* Menu: lidt mindre afstand, så den kan være på mobil */
