@@ -343,27 +343,6 @@ main > section {
   margin-bottom: 20px;
 }
 
-/* Kontakt-knap */
-.btn-kontakt {
-  display: inline-block;
-  background-color: var(--color-yellow);
-  color: var(--color-brown);
-  padding: 14px 20px;
-  border-radius: 6px;
-  text-decoration: none;
-  font-family: var(--font-heading);
-  font-size: 1.25rem;
-  text-transform: uppercase;
-  transition:
-    background-color 0.2s,
-    color 0.2s;
-}
-
-.btn-kontakt:hover {
-  background-color: var(--color-hover);
-  color: var(--color-yellow);
-}
-
 /* Billede */
 .faq-figure {
   width: 100%;
