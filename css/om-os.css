@@ -240,10 +240,7 @@ DESKTOP
   }
 }
 
-/* =================================
-Mindre overskrifter på mobil
-==================================== */
-
+/* Mobil */
 @media (max-width: 799px) {
   .section-title {
     font-size: 1.8rem;
@@ -251,5 +248,19 @@ Mindre overskrifter på mobil
 
   main h2:not(.section-title) {
     font-size: 1.5rem;
+  }
+
+  /* Tekst før billede */
+  .om-text {
+    grid-row: 1;
+  }
+
+  .om-img {
+    grid-row: 2;
+  }
+
+  .om-grid {
+    gap: 16px;
+    margin-bottom: 32px;
   }
 }
