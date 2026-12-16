@@ -1,4 +1,4 @@
-.sektion_1 {
+.sektion-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 50px;
@@ -9,7 +9,7 @@
   grid-template-columns: 1fr 1fr;
 }
 
-.sektion_2 {
+.sektion-4 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 50px;
@@ -24,8 +24,24 @@
   padding-top: 50px;
 }
 
+.h2-3 {
+  padding-top: 30px;
+}
+
 .aaben {
   object-fit: contain;
   width: 337px;
   padding-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .sektion-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .sektion-3 {
+    grid-template-columns: 1fr;
+  }
 }
