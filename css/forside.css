@@ -4,6 +4,16 @@
   gap: 50px;
 }
 
+.sektion-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.sektion-3 h2 {
+  grid-column: 1 / -1;
+}
+
 .grid_1-1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
