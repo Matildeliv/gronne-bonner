@@ -57,6 +57,10 @@ main > section {
   border-top: 7px solid currentColor;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .faq-link:hover {
   color: var(--color-hover);
 }
