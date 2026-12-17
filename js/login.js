@@ -2,7 +2,7 @@ class Login extends HTMLElement {
   constructor() {
     super();
     this.attachShadow({
-      mode: "open"
+      mode: "open",
     });
   }
   connectedCallback() {
@@ -88,11 +88,9 @@ class Login extends HTMLElement {
     </div>`;
     this.render();
 
-    this.shadowRoot.querySelector("form").addEventListener("submit", e => {
+    this.shadowRoot.querySelector("form").addEventListener("submit", (e) => {
       e.preventDefault();
-      if (
-        this.shadowRoot.querySelector("input[name=pass]").value === "ek"
-      ) {
+      if (this.shadowRoot.querySelector("input[name=pass]").value === "ek") {
         document.querySelector("#totally-delete-me").remove();
         localStorage.setItem("iform-totally-logged-in", true);
       }
