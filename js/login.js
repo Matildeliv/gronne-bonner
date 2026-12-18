@@ -13,6 +13,7 @@ class Login extends HTMLElement {
           position:fixed;
           width:100vw;
           height:100vh;
+          color: #000;
       }
       .loginmodal-container {
         padding: 30px;
@@ -28,6 +29,7 @@ class Login extends HTMLElement {
       .loginmodal-container h1 {
         text-align: center;
         font-size: 1.8em;
+        
       }
       .loginmodal-container input[type=submit] {
         width: 100%;
